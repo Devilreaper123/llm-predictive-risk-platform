@@ -1,0 +1,16 @@
+# SEC raw filings (too large)
+data/sec_filings/
+# data/sec_filings_extracted/
+
+# Model artifacts
+artifacts/models/
+artifacts/index/
+artifacts/metadata/
+
+# Logs
+logs/
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
