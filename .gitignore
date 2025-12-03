@@ -9,7 +9,7 @@ artifacts/metadata/
 
 # Logs
 logs/
-
+.env
 # Python environment
 .venv/
 __pycache__/
